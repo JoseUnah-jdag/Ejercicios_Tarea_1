@@ -7,9 +7,8 @@ const personas = [{
             nombre: "Maria",
         }];
 
-const obtenerUsuario = (id) => {
+function obtenerUsuario(id){
     return new Promise(function (resolve, reject) {
-
         setTimeout(() => {
             if (id!=null) {
                 resolve(
